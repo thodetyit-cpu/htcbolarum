@@ -1,12 +1,12 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Harvest Celebration | Holy Trinity Church, Bolarum',
-  description: 'Harvest Celebration at CSI Holy Trinity Church, Bolarum — stalls, games, food, arts & crafts, the Harvest Auction and the Special Biryani Counter.',
+  title: 'Happy New Year 2027 | Holy Trinity Church, Bolarum',
+  description: 'New beginnings, renewed faith and unending grace. New Year greetings from CSI Holy Trinity Church, Bolarum.',
   metadataBase: new URL('https://htcbolarum.in'),
   openGraph: {
-    title: 'Harvest Celebration | Holy Trinity Church, Bolarum',
-    description: 'Celebrate the harvest with food, fellowship, games, creativity and community.',
+    title: 'Happy New Year 2027 | Holy Trinity Church, Bolarum',
+    description: 'May the love of Christ fill our homes, guide our paths and unite us as one church family.',
     url: 'https://htcbolarum.in',
     siteName: 'Holy Trinity Church, Bolarum',
     type: 'website',
